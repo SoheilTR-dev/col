@@ -1,0 +1,65 @@
+@mixin soheil($width , $shadow , $back , $colorh2 , $border_raduis , $font){
+    width: $width;
+    height: 650px;
+    background-color: $back;
+    border-radius: $border_raduis;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: $shadow;
+    margin: 100px auto;
+    
+    .title{
+        width: 100px;
+        height: 10%;
+        text-align: center;
+        color: $colorh2;
+        background-color: rgb(188, 34, 34);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: $border_raduis;
+
+    }
+    p{
+        width: 80%;
+        height: 30%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: $colorh2;
+        font-family: $font;
+    }
+
+}
+.parent{
+    @include soheil (50% , 0px 5px 10px rgb(34, 0, 0) , rgb(34, 0, 0) , white , 15px , cursive)
+}
+.parent1{
+    @include soheil (40% , 0px 5px 10px rgb(253, 5, 5) , rgb(0, 0, 0) , white , 15px , cursive)
+}
+@each $i in 1,2,3,4,5,6,7,8,9,10,11,12 {
+    .col-md-#{$i} {
+        width: 8.33333% * $i;
+        height: 180px;
+        background-color: brown;
+        margin-top: 100px;
+        color: white;
+        font-family: cursive;
+        border-radius: 10px;
+    }
+    .offset-md-#{$i} {
+        margin-left: 8.33333% * $i;
+        
+    }
+}
+
+@each $i in 1,2,3,4,5,6 {
+
+    .p-md-#{$i} {
+        padding: 0.5rem * $i;
+    }
+
+}
+

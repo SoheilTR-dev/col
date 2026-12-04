@@ -1,0 +1,9 @@
+@import url(./mobile/mobile.css) only screen and (min-width:0px);
+@import url(./tablet/tablet.css) only screen and (min-width:576px);
+@import url(./desktop/desktop.css) only screen and (min-width:1000px);
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: cursive;
+}
